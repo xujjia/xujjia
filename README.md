@@ -1,6 +1,6 @@
 # Jia Xu
 
-Principal Research Scientist · Visiting Professor, Rutgers University
+Research Scientist · Visiting Professor, Rutgers University
 PhD RWTH-Aachen under Prof. Hermann Ney
 Handbook Chair, ACL 2026
 
